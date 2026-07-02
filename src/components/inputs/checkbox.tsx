@@ -11,7 +11,7 @@ interface Props {
 export function Checkbox({ id, label }: Props) {
     return (
 
-        <div className="group flex items-start text-center w-full" >
+        <div className="group flex items-start text-center" >
             <input
                 type="checkbox"
                 name="checkbox-one"
@@ -21,8 +21,10 @@ export function Checkbox({ id, label }: Props) {
                             hover:outline-none 
                             cursor-pointer
                             mr-2 
-                            text-input-textDefault
-                            size-6 border-3  
+                            text-input-borderActive
+                            size-6 
+                            border-3
+                            hover:border-input-borderActive
                             focus:ring-0 focus:ring-transparent focus:outline-none focus:shadow-none
                             rounded-md
                         "

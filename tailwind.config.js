@@ -16,6 +16,7 @@ module.exports = {
         primary: '#0D47A1',       // Azul Francano (Botões, Topbar, Bordas em Foco)
         accent: '#FBC02D',        // Amarelo Ouro (Avisos/Chaves Pendentes)
         error: '#D32F2F',         // Vermelho Alerta (Alertas e Erros)
+        
         backgroundColor: {
           'main': '#F8F9FA',   // bg-main
           'card': '#FFFFFF',   // bg-card

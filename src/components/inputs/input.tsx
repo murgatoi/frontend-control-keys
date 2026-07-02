@@ -19,10 +19,10 @@ interface Props {
 export function Input({ id, placeholder, Icon, type, label }: Props) {
     return (
         <div className="my-4 w-full">
-            {label && <label className="font-bold" htmlFor="user">{label}</label>}
+            {label && <label className="font-bold text-xl" htmlFor="user">{label}</label>}
             <div
                 className="
-            h-12 
+                        h-12 
                         group 
                         flex
                         items-center 
@@ -32,7 +32,7 @@ export function Input({ id, placeholder, Icon, type, label }: Props) {
                         ring-2
                         my-1
                         ring-input-borderDefault
-                        has-[:focus]:ring-2 s
+                        has-[:focus]:ring-2
                         has-[:focus]:ring-input-borderActive
                         " >
 
@@ -45,7 +45,7 @@ export function Input({ id, placeholder, Icon, type, label }: Props) {
                     type={type}
                     id={id}
                     placeholder={placeholder}
-                    className="w-full h-full border-transparent focus:border-transparent focus:ring-0"
+                    className="h-8 w-full border-transparent bg-transparent focus:border-transparent focus:bg-transparent focus:ring-0"
                 />
             </div>
         </div>
@@ -57,7 +57,15 @@ export function InputPassword({ id, placeholder, Icon, label }: Props) {
 
     return (
         <div className="my-4 w-full">
-            {label && <label className="font-bold" htmlFor="user">{label}</label>}
+            {label &&
+                <label className="
+                                  font-bold 
+                                  text-xl"
+                    htmlFor={id}
+                >
+                    {label}
+                </label>
+            }
             <div
                 className="
                         group
@@ -71,7 +79,8 @@ export function InputPassword({ id, placeholder, Icon, label }: Props) {
                          my-2
                         has-[:focus]:border-input-borderActive 
                         has-[:focus]:ring-2 
-                        has-[:focus]:ring-input-borderActive" >
+                        has-[:focus]:ring-input-borderActive"
+            >
                 {
                     Icon
                     &&
@@ -81,10 +90,10 @@ export function InputPassword({ id, placeholder, Icon, label }: Props) {
                     type={!show ? 'password' : 'text'}
                     id={id}
                     placeholder={placeholder}
-                    className="h-8 w-full border-transparent focus:border-transparent focus:ring-0"
+                    className="h-8 w-full border-transparent bg-transparent focus:border-transparent focus:bg-transparent focus:ring-0"
                 />
                 {!show ?
-                    <FaRegEye onClick={() => isShow(!show)} className="size-6 mr-3" />
+                    <FaRegEye onClick={() => isShow(!show)} className="size-6 mr-3 " />
                     :
                     <FaRegEyeSlash onClick={() => isShow(!show)} className="size-6 mr-3" />
                 }
