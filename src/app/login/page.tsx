@@ -1,17 +1,17 @@
+'use client';
 
-
+import Link from 'next/link';
 import { LuUserRound, LuKeySquare } from "react-icons/lu";
+
 import { Input, InputPassword } from "../../components/inputs/input";
 import { Checkbox } from "../../components/inputs/checkbox";
+import { useRouter } from 'next/navigation';
 
 
 let sector = "Recepção"
+export default function RootLayout({ children }: { children: React.ReactNode; }) {
+    const router = useRouter();
 
-export default function RootLayout({
-    children,
-}: {
-    children: React.ReactNode;
-}) {
     return (
         <main className="w-full h-full flex ">
             <section className="w-1/2 h-full flex flex-col items-center justify-center">
@@ -40,9 +40,17 @@ export default function RootLayout({
                         </div>
                         <div className="flex justify-between w-full my-4">
                             <Checkbox label="Mantenha-se conectado" />
-                            <a href="/" className="underline italic text-primary w-auto">Esqueceu sua senha?</a>
+                            <Link href="/" className="underline italic text-primary w-auto">Esqueceu sua senha?</Link >
                         </div>
-                        <button className="w-full h-14 bg-primary text-white font-medium py-2.5 px-4 rounded-lg transition duration-200 shadow-sm">Acessar Painel</button>
+                        <Link
+                            href="/home"
+                            className="w-full h-14 bg-primary text-white font-medium py-2.5 px-4 rounded-lg transition duration-200 shadow-sm"
+                        >Acessar Painel
+                        </Link>
+                        <button
+                            className="w-full h-14 bg-primary text-white font-medium py-2.5 px-4 rounded-lg transition duration-200 shadow-sm"
+                        >Acessar Painel</button>
+
                     </form>
                 </div>
             </section>

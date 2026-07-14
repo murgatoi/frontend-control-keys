@@ -1,5 +1,6 @@
 module.exports = {
   content: [
+    "./app/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}", // Se estiver usando a App Router (Next 13+)
     "./pages/**/*.{js,ts,jsx,tsx,mdx}", // Se estiver usando a Pages Router
     "./components/**/*.{js,ts,jsx,tsx,mdx}", // Seus componentes reutilizáveis
